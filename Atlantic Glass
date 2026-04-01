@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atlantic GLASS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body {
+  background:#0b1120;
+  color:white;
+}
+
+/* NAVBAR */
+nav {
+  position:fixed;
+  width:100%;
+  top:0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 30px;
+  background:rgba(0,0,0,0.6);
+  backdrop-filter:blur(10px);
+  z-index:999;
+}
+
+nav img {
+  height:40px;
+}
+
+nav a {
+  color:white;
+  margin-left:15px;
+  text-decoration:none;
+}
+
+/* HERO */
+.hero {
+  height:100vh;
+  background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.8)),
+  url('https://images.unsplash.com/photo-1503387762-592deb58ef4e');
+  background-size:cover;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+.hero h1 {
+  font-size:50px;
+  animation:fadeDown 1s;
+}
+
+.hero p {
+  margin-top:10px;
+  opacity:0.8;
+}
+
+.btn {
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 25px;
+  background:#00d4ff;
+  color:black;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.btn:hover {
+  transform:scale(1.1);
+  background:white;
+}
+
+/* SECTION */
+.section {
+  padding:80px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.section h2 {
+  text-align:center;
+  margin-bottom:40px;
+  color:#00d4ff;
+}
+
+/* GLASS CARD */
+.card {
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(10px);
+  padding:25px;
+  border-radius:15px;
+  margin-bottom:20px;
+  transition:0.4s;
+}
+
+.card:hover {
+  transform:translateY(-10px);
+  box-shadow:0 10px 40px rgba(0,212,255,0.3);
+}
+
+/* GRID */
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+/* GALLERY */
+.gallery img {
+  width:100%;
+  border-radius:15px;
+  transition:0.4s;
+}
+
+.gallery img:hover {
+  transform:scale(1.05);
+}
+
+/* ANIMATION */
+@keyframes fadeDown {
+  from {opacity:0; transform:translateY(-30px);}
+  to {opacity:1;}
+}
+
+/* FOOTER */
+footer {
+  text-align:center;
+  padding:20px;
+  background:#020617;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <img src="logo.png">
+  <div>
+    <a href="#tentang">Tentang</a>
+    <a href="#layanan">Layanan</a>
+    <a href="#galeri">Proyek</a>
+    <a href="#kontak">Kontak</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <h1>Atlantic GLASS</h1>
+    <p>Solusi Profesional UPVC, Kaca & Aluminium</p>
+    <a href="https://wa.me/6282221845405" class="btn">Hubungi Kami</a>
+  </div>
+</div>
+
+<!-- TENTANG -->
+<div class="section" id="tentang">
+  <h2>Tentang Kami</h2>
+  <div class="card">
+    <p>
+    Atlantic Glas adalah perusahaan terpercaya dalam bidang UPVC, kaca, dan aluminium.
+    Mengutamakan kualitas, estetika, dan ketahanan dalam setiap proyek.
+    <br><br>
+    Dipercaya berbagai proyek di Aceh dengan hasil rapi dan profesional.
+    </p>
+  </div>
+</div>
+
+<!-- LAYANAN -->
+<div class="section" id="layanan">
+  <h2>Layanan Kami</h2>
+  <div class="grid">
+    <div class="card">UPVC Premium</div>
+    <div class="card">Kaca Tempered</div>
+    <div class="card">Aluminium Custom</div>
+    <div class="card">Interior & Partisi</div>
+  </div>
+</div>
+
+<!-- GALERI -->
+<div class="section" id="galeri">
+  <h2>Proyek Kami</h2>
+  <div class="grid gallery">
+    <img src="1.jpg">
+    <img src="2.jpg">
+    <img src="3.jpg">
+    <img src="4.jpg">
+  </div>
+</div>
+
+<!-- KONTAK -->
+<div class="section" id="kontak">
+  <h2>Kontak</h2>
+  <div class="card">
+    <p>WhatsApp: 082221845405</p>
+    <a href="https://wa.me/6282221845405" class="btn">Chat Sekarang</a>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Atlantic GLASS</p>
+</footer>
+
+</body>
+</html>
